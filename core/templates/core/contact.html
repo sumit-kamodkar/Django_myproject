@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #1e3c72, #2a5298);
+            color: white;
+        }
+        .contact-box {
+            width: 800px;
+            margin: 100px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            font-size: 30px;
+            color: black;
+        }
+        h1 {
+            font-size: 48px;
+            text-align: center;
+        }
+        p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+        a {
+            color: #ffd369;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    {% include 'core/navbar.html' %}
+
+<div class="contact-box">
+    <h1>Contact Info</h1>
+    <p>📞 {{ phone }}</p>
+    <p>📧 {{ email }}</p>
+    <p>🔗 <a href="{{ linkedin }}" target="_blank">LinkedIn Profile</a></p>
+</div>
+
+</body>
+</html>

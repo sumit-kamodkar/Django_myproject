@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #1e3c72, #2a5298);
+            color: white;
+        }
+        h1 {
+            font-size: 48px;
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            width: 700px;
+            text-align: center;
+            gap: 20px;
+            padding: 40px;
+            margin-left: 750px;
+        }
+        .box {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .box:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    {% include 'core/navbar.html' %}
+
+<h1>Our Services</h1>
+
+<div class="grid">
+    {% for service in services %}
+        <div class="box">
+            {{ service }}
+        </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>

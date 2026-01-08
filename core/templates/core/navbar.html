@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", system-ui, sans-serif;
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 16px 48px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        background: rgba(15, 23, 42, 0.75);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .logo {
+        font-size: 22px;
+        font-weight: 700;
+        color: #ffffff;
+        letter-spacing: 1px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 32px;
+    }
+
+    .nav-links a {
+        position: relative;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+        color: #e5e7eb;
+        padding-bottom: 4px;
+        transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: #38bdf8;
+    }
+
+    .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        bottom: -6px;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, #38bdf8, #22d3ee);
+        transition: all 0.35s ease;
+        transform: translateX(-50%);
+        border-radius: 2px;
+    }
+
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+
+    /* subtle glow on hover */
+    .nav-links a:hover {
+        text-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+    }
+</style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">MyDjangoApp</div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/service/">Service</a>
+            <a href="/contact/">Contact</a>
+        </div>
+    </div>
+    
+</body>
+</html>
